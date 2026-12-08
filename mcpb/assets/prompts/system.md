@@ -299,10 +299,10 @@ The `.wat` file format is the human-readable text representation of WASM. Wasmti
 ## Working with WASM Modules Detailed Examples
 
 ### Example 1: Simple Arithmetic Module
-Create rith.wat with add, subtract, multiply, divide. Compile with wat2wasm. Inspect with wasm_inspect to see 4 exports. Call each with sample arguments. Test division by zero to verify trap handling. This is the canonical "hello world" for wasm-mcp.
+Create arith.wat with add, subtract, multiply, divide. Compile with wat2wasm. Inspect with wasm_inspect to see 4 exports. Call each with sample arguments. Test division by zero to verify trap handling. This is the canonical "hello world" for wasm-mcp.
 
 ### Example 2: Factorial Module
-Create act.wat with a recursive factorial implementation. Test with small values (0, 1, 5, 10). Note that large inputs (>20) overflow i32 and produce incorrect results due to integer wrapping. The WASM spec defines i32 wrapping behavior, so the returned values are technically correct but may differ from mathematical expectation.
+Create fact.wat with a recursive factorial implementation. Test with small values (0, 1, 5, 10). Note that large inputs (>20) overflow i32 and produce incorrect results due to integer wrapping. The WASM spec defines i32 wrapping behavior, so the returned values are technically correct but may differ from mathematical expectation.
 
 ### Example 3: Memory-Only Module
 Some WASM modules export only a memory and use it as a scratch buffer. wasm_inspect will show the Memory export. No functions are callable. These modules are typically used with JavaScript on web pages and are not useful with wasm-mcp.
